@@ -119,6 +119,12 @@ Published request limits.
 
 - [Adverity Rate Limits](https://apis.io/rate-limits/adverity/adverity-rate-limits/)
 
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Adverity Finops](https://apis.io/finops/adverity/adverity-finops/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
@@ -139,18 +145,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 53.8** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 54.6** — strong · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
-| Discoverability | 65.0 |
+| Discoverability | 71.7 |
 | Contract quality | 39.0 |
 | Contract governance | 18.2 |
-| Operational transparency | 71.1 |
+| Operational transparency | 64.3 |
 | Developer ergonomics | 61.9 |
-| Access clarity | 46.1 |
+| Access clarity | 51.1 |
 
-**Agent readiness 44.8** — agent-ready (gated down from agent-native)
+**Agent readiness 43.9** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -175,6 +181,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
 **Regulatory alignment 45.1** — Horizontal (data, software, accessibility, platform)
 
